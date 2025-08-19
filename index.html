@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign-up Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background">
+    <img class="img1" src="halie-west-25xggax4bSA-unsplash.jpg" alt="Background image">
+    <div class="middle">
+      <img class="img2" src="odin-lined.png" alt="Odin logo">
+      <div class="text">ODIN</div>
+    </div>
+    <div class="bottom">
+      Photo by <a href="#">Halie West</a> and <a href="#">Unsplash</a>
+    </div>
+  </div>
+
+  <div class="Form">
+    <div class="intro">
+      <div class="note">
+        This is not a real online service! You know 
+        you need something like this in your life to help
+        your deepest dreams.
+        <span class="signup">Sign up <em>now</em> to get started</span>
+        <span class="moto">You <em>know</em> you want to.</span>
+      </div>
+    </div>
+
+    <form id="signupForm">
+      <h3>Let's do this!</h3>
+      <div class="main">
+        <fieldset class="fieldset1">   
+          <div>             
+            <label for="firstName">First name</label><br>
+            <input type="text" id="firstName" name="firstName" required>
+          </div>
+          <div>
+            <label for="email">Email</label><br>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div>
+            <label for="password">Password</label><br>
+            <input type="password" id="password" name="password" required>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset2">
+          <div>
+            <label for="lastName">Last name</label><br>
+            <input type="text" id="lastName" name="lastName" required>
+          </div>
+          <div>
+            <label for="phoneNumber">Phone number</label><br>
+            <input type="tel" id="phoneNumber" name="phoneNumber" pattern="[0-9]{10}" required>
+          </div>
+          <div>
+            <label for="confirmPassword">Confirm Password</label><br>
+            <input type="password" id="confirmPassword" name="confirmPassword" required>
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="footer">
+        <button type="submit">Create Account</button>
+        <div>Already have an account? <a href="#">Log in</a></div>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
